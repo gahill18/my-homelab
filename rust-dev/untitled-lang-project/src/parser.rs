@@ -1,6 +1,8 @@
 use std::io;
 
-pub fn tokens_from_str(text: &str) -> Vec<String> {
-    let mut tokens: Vec<String> = Vec::new();
+type Token = String;
+
+pub fn tokens_from_str(text: &str) -> Vec<Token> {
+    let mut tokens: Vec<Token> = Vec::new();
     return tokens;
 }
